@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T11:09:12Z",
+  "lastUpdated": "2026-11-29T19:38:20Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
     "msna": 32,
     "planSub": 24,
-    "planApproval": 34,
+    "planApproval": 36,
     "client": 25
   },
   "eoCounts": {
@@ -2661,7 +2661,7 @@
         "Conflict between Ansar Allah (AA) and the Saudi-backed internationally recognized government (IRG) of Yemen has escalated sharply in the past 2 months, displacing more than 268,000 people. AA\u2019s tightening siege of Taiz has cut off 800,000 people from humanitarian aid, increased food and water prices, and limited the availability of essential medicine as needs in the city continue to grow."
       ],
       "affected": 1077264,
-      "budget": null,
+      "budget": 1000000.0,
       "gap": null,
       "crf": null,
       "appeal": null,
@@ -2671,7 +2671,7 @@
       "daysMSNA": null,
       "daysMSNAStart": null,
       "daysPlanSub": null,
-      "daysPlanApproval": null,
+      "daysPlanApproval": 70,
       "avgDisbToSig": null,
       "avgSigToReceipt": null,
       "fundingSecured": null,
@@ -2689,7 +2689,7 @@
       "dateMSNAStart": null,
       "dateMSNA": null,
       "datePlanSub": null,
-      "datePlanApproval": null,
+      "datePlanApproval": "Nov 26, 2026",
       "dateFirstClient": null,
       "dateFirstCash": null,
       "date6moMark": "Apr 28, 2027",
@@ -2699,7 +2699,7 @@
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Conflict",
       "pctFunded": null,
-      "link": null,
+      "link": "https://airtable.com/app3O6viECRoBLOfS/shrE27tYVh0AHkv94?f9pAJ=rechdPQV0gSOclo0a",
       "firstServiceType": "",
       "newOrExisting": "",
       "sapStartTriggered": true,
