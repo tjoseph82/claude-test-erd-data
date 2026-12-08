@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-08T05:50:58Z",
+  "lastUpdated": "2026-12-08T17:20:03Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
     "msna": 32,
     "planSub": 24,
     "planApproval": 36,
-    "client": 25
+    "client": 26
   },
   "eoCounts": {
     "*Emergency PHC": 8,
     "*Community Management of Acute Malnutrition (CMAM) + Infant and Young Child Feeding (IYCF)": 4,
-    "*Emergency Basic Needs and Food Security": 9,
+    "*Emergency Basic Needs and Food Security": 10,
     "*Focused MHPSS Interventions": 4,
     "Responsive Information Services": 2,
     "*Outbreak Prevention and Response": 3,
@@ -99,6 +99,11 @@
       ],
       "rbo": [
         {
+          "n": "",
+          "r": 0,
+          "t": null
+        },
+        {
           "n": "*MISP for SRH",
           "r": 75,
           "t": 390
@@ -134,6 +139,11 @@
         },
         {
           "o": "*Emergency PHC",
+          "q": "Planned Offering Pending Implementation",
+          "d": ""
+        },
+        {
+          "o": "",
           "q": "Planned Offering Pending Implementation",
           "d": ""
         },
@@ -2739,8 +2749,8 @@
       "gap": 425949.0,
       "crf": null,
       "appeal": null,
-      "reached": null,
-      "daysClient": null,
+      "reached": 1.15,
+      "daysClient": 51,
       "daysDecision": 13,
       "daysMSNA": null,
       "daysMSNAStart": null,
@@ -2750,10 +2760,10 @@
       "avgSigToReceipt": null,
       "fundingSecured": null,
       "target": 15080,
-      "totalReach": 0,
+      "totalReach": 1727,
       "totalInOpArea": null,
-      "reach6moClass": 0,
-      "reach6moSvc": 0,
+      "reach6moClass": 1727,
+      "reach6moSvc": 1727,
       "pct10Target6mo": null,
       "pctReachOpArea": null,
       "tenPctAffected": 15080.0,
@@ -2768,13 +2778,15 @@
       "dateFirstCash": null,
       "date6moMark": "Apr 06, 2027",
       "date3moMark": "Jan 06, 2027",
-      "dateLastReach": "Oct 13, 2026",
+      "dateLastReach": "Dec 08, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Conflict",
       "pctFunded": null,
       "link": "https://airtable.com/app3O6viECRoBLOfS/shrE27tYVh0AHkv94?f9pAJ=recNC8ZUzuYjiKCyb",
-      "firstServiceType": "",
+      "firstServiceType": [
+        "recrIdLWM9DETcg8p"
+      ],
       "newOrExisting": "",
       "sapStartTriggered": true,
       "sapMidTriggered": "",
@@ -2791,9 +2803,27 @@
         "msnaCompleted": "Pending",
         "localSystems": ""
       },
-      "rbm": [],
-      "rbo": [],
-      "fs": [],
+      "rbm": [
+        {
+          "m": "Nov 2026",
+          "i": 1727,
+          "p": 0
+        }
+      ],
+      "rbo": [
+        {
+          "n": "*Emergency Basic Needs and Food Security",
+          "r": 1727,
+          "t": 20507
+        }
+      ],
+      "fs": [
+        {
+          "o": "*Emergency Basic Needs and Food Security",
+          "d": "Nov 27, 2026",
+          "type": "Multipurpose Cash Assistance "
+        }
+      ],
       "or": [],
       "pd": [],
       "qi": []
