@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:20:03Z",
+  "lastUpdated": "2026-12-09T02:58:03Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
@@ -2672,7 +2672,7 @@
       ],
       "affected": 1077264,
       "budget": 1000000.0,
-      "gap": 358000.0,
+      "gap": -2000.0,
       "crf": null,
       "appeal": null,
       "reached": null,
