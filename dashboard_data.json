@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T02:58:03Z",
+  "lastUpdated": "2026-12-09T15:53:05Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
@@ -44,7 +44,7 @@
       "daysPlanSub": 6,
       "daysPlanApproval": 14,
       "avgDisbToSig": null,
-      "avgSigToReceipt": null,
+      "avgSigToReceipt": 18.3,
       "fundingSecured": 544852.0,
       "target": 277280,
       "totalReach": 1867,
@@ -153,7 +153,41 @@
           "d": ""
         }
       ],
-      "pd": [],
+      "pd": [
+        {
+          "partner": "",
+          "offering": "*Community Management of Acute Malnutrition (CMAM) + Infant and Young Child Feeding (IYCF)",
+          "en": "Existing",
+          "disb": null,
+          "fs": null,
+          "fd": null,
+          "agreement": null,
+          "disbToSig": "",
+          "sigToReceipt": -21
+        },
+        {
+          "partner": "",
+          "offering": "*Emergency Basic Needs and Food Security",
+          "en": "Existing",
+          "disb": null,
+          "fs": null,
+          "fd": null,
+          "agreement": null,
+          "disbToSig": "",
+          "sigToReceipt": -8
+        },
+        {
+          "partner": "",
+          "offering": "Community WASH",
+          "en": "Existing",
+          "disb": null,
+          "fs": null,
+          "fd": null,
+          "agreement": null,
+          "disbToSig": "",
+          "sigToReceipt": 84
+        }
+      ],
       "qi": []
     },
     {
