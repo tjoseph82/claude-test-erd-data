@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T02:06:33Z",
+  "lastUpdated": "2026-12-11T18:46:58Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
@@ -81,8 +81,8 @@
       "sap": {
         "plan": "Yes",
         "learning": "Not Applicable",
-        "feedback": "Pending",
-        "feedbackTime": "Pending",
+        "feedback": "Yes",
+        "feedbackTime": "Yes",
         "safeguarding": "Pending",
         "partners": "Not Applicable",
         "indicators80": "Pending",
@@ -620,7 +620,7 @@
       "gap": 10681619.0,
       "crf": 2000000.0,
       "appeal": null,
-      "reached": 1.16,
+      "reached": 1.58,
       "daysClient": 25,
       "daysDecision": 0,
       "daysMSNA": null,
@@ -631,12 +631,12 @@
       "avgSigToReceipt": null,
       "fundingSecured": 4318381.0,
       "target": 480523,
-      "totalReach": 117372,
+      "totalReach": 158790,
       "totalInOpArea": 1002392,
-      "reach6moClass": 117372,
-      "reach6moSvc": 117372,
+      "reach6moClass": 158790,
+      "reach6moSvc": 158790,
       "pct10Target6mo": null,
-      "pctReachOpArea": 11.71,
+      "pctReachOpArea": 15.84,
       "tenPctAffected": 1008150.9,
       "pctPrep": null,
       "dateClassified": "May 15, 2026",
@@ -649,7 +649,7 @@
       "dateFirstCash": null,
       "date6moMark": "Nov 14, 2026",
       "date3moMark": "Aug 14, 2026",
-      "dateLastReach": "Nov 12, 2026",
+      "dateLastReach": "Dec 11, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct Implementation",
       "type": "Outbreak",
@@ -666,7 +666,7 @@
         "plan": "Yes",
         "learning": "Pending",
         "feedback": "Yes",
-        "feedbackTime": "Pending",
+        "feedbackTime": "Yes",
         "safeguarding": "Pending",
         "partners": "Pending",
         "indicators80": "Pending",
@@ -677,17 +677,17 @@
       "rbm": [
         {
           "m": "Sep 2026",
-          "i": 40457,
-          "p": 0
+          "i": 40578,
+          "p": 9113
         },
         {
           "m": "Nov 2026",
-          "i": 128,
+          "i": 34628,
           "p": 0
         },
         {
           "m": "Jul 2026",
-          "i": 6751,
+          "i": 7024,
           "p": 0
         },
         {
@@ -697,39 +697,39 @@
         },
         {
           "m": "Jun 2026",
-          "i": 6561,
+          "i": 6885,
           "p": 0
         },
         {
           "m": "Oct 2026",
-          "i": 30267,
+          "i": 27354,
           "p": 0
         }
       ],
       "rbo": [
         {
           "n": "Community Risk Mitigation and Access",
-          "r": 800,
+          "r": 878,
           "t": 650
         },
         {
           "n": "*Social Work in Emergencies",
-          "r": 1072,
+          "r": 1327,
           "t": 225
         },
         {
           "n": "Responsive Information Services",
-          "r": 78845,
+          "r": 112534,
           "t": 97500
         },
         {
           "n": "*Focused MHPSS Interventions",
-          "r": 1124,
+          "r": 1176,
           "t": null
         },
         {
           "n": "*Outbreak Prevention and Response",
-          "r": 36234,
+          "r": 43578,
           "t": 192082
         }
       ],
@@ -1357,8 +1357,8 @@
       "sap": {
         "plan": "Yes",
         "learning": "Not Applicable",
-        "feedback": "Pending",
-        "feedbackTime": "Pending",
+        "feedback": "Yes",
+        "feedbackTime": "Yes",
         "safeguarding": "Pending",
         "partners": "Not Applicable",
         "indicators80": "Pending",
@@ -1616,7 +1616,7 @@
       "gap": 1650000.0,
       "crf": 350000.0,
       "appeal": null,
-      "reached": 36.84,
+      "reached": 40.94,
       "daysClient": 6,
       "daysDecision": 13,
       "daysMSNA": null,
@@ -1627,12 +1627,12 @@
       "avgSigToReceipt": 24.7,
       "fundingSecured": 350000.0,
       "target": 184000,
-      "totalReach": 108456,
+      "totalReach": 120548,
       "totalInOpArea": 294415,
-      "reach6moClass": 108456,
-      "reach6moSvc": 108456,
+      "reach6moClass": 120548,
+      "reach6moSvc": 120548,
       "pct10Target6mo": null,
-      "pctReachOpArea": 36.84,
+      "pctReachOpArea": 40.94,
       "tenPctAffected": 29441.5,
       "pctPrep": null,
       "dateClassified": "Jan 27, 2026",
@@ -1645,7 +1645,7 @@
       "dateFirstCash": null,
       "date6moMark": "Jul 26, 2026",
       "date3moMark": "Apr 26, 2026",
-      "dateLastReach": "Aug 11, 2026",
+      "dateLastReach": "Dec 11, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Conflict",
@@ -1850,12 +1850,12 @@
       "newOrExisting": "",
       "sapStartTriggered": true,
       "sapMidTriggered": true,
-      "sapEndTriggered": "",
+      "sapEndTriggered": true,
       "sap": {
         "plan": "Yes",
         "learning": "Not Applicable",
-        "feedback": "Pending",
-        "feedbackTime": "Pending",
+        "feedback": "Yes",
+        "feedbackTime": "Yes",
         "safeguarding": "Pending",
         "partners": "Not Applicable",
         "indicators80": "Pending",
@@ -2021,8 +2021,8 @@
       "sap": {
         "plan": "Yes",
         "learning": "Not Applicable",
-        "feedback": "Pending",
-        "feedbackTime": "Pending",
+        "feedback": "Yes",
+        "feedbackTime": "Yes",
         "safeguarding": "Pending",
         "partners": "Not Applicable",
         "indicators80": "Pending",
@@ -2139,7 +2139,7 @@
       "gap": 3424390.0,
       "crf": 425000.0,
       "appeal": null,
-      "reached": 17.88,
+      "reached": 20.86,
       "daysClient": 34,
       "daysDecision": 1,
       "daysMSNA": null,
@@ -2150,10 +2150,10 @@
       "avgSigToReceipt": -4.0,
       "fundingSecured": 1575610.0,
       "target": 685337,
-      "totalReach": 329882,
+      "totalReach": 384868,
       "totalInOpArea": null,
-      "reach6moClass": 329882,
-      "reach6moSvc": 329882,
+      "reach6moClass": 384868,
+      "reach6moSvc": 384868,
       "pct10Target6mo": null,
       "pctReachOpArea": null,
       "tenPctAffected": 184533.6,
@@ -2168,7 +2168,7 @@
       "dateFirstCash": null,
       "date6moMark": "Nov 17, 2026",
       "date3moMark": "Aug 17, 2026",
-      "dateLastReach": "Nov 10, 2026",
+      "dateLastReach": "Dec 11, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Outbreak",
@@ -2184,8 +2184,8 @@
       "sap": {
         "plan": "Yes",
         "learning": "Not Applicable",
-        "feedback": "Pending",
-        "feedbackTime": "Pending",
+        "feedback": "Yes",
+        "feedbackTime": "Yes",
         "safeguarding": "Pending",
         "partners": "Not Applicable",
         "indicators80": "Pending",
@@ -2195,13 +2195,18 @@
       },
       "rbm": [
         {
+          "m": "Nov 2026",
+          "i": 54986,
+          "p": 0
+        },
+        {
           "m": "Jun 2026",
           "i": 79764,
           "p": 0
         },
         {
           "m": "Sep 2026",
-          "i": 121290,
+          "i": 121289,
           "p": 0
         },
         {
@@ -2222,18 +2227,18 @@
       ],
       "rbo": [
         {
-          "n": "Responsive Information Services",
-          "r": 198678,
-          "t": null
-        },
-        {
           "n": "*Outbreak Prevention and Response",
-          "r": 128359,
+          "r": 156714,
           "t": null
         },
         {
           "n": "*Focused MHPSS Interventions",
-          "r": 2846,
+          "r": 2996,
+          "t": null
+        },
+        {
+          "n": "Responsive Information Services",
+          "r": 225157,
           "t": null
         }
       ],
@@ -2811,7 +2816,7 @@
         "partners": "Pending",
         "indicators80": "Pending",
         "sequenced": "",
-        "msnaCompleted": "Pending",
+        "msnaCompleted": "Yes - Secondary Data only",
         "localSystems": ""
       },
       "rbm": [],
@@ -2887,7 +2892,7 @@
         "partners": "Not Applicable",
         "indicators80": "Pending",
         "sequenced": "",
-        "msnaCompleted": "Pending",
+        "msnaCompleted": "Yes - Secondary Data only",
         "localSystems": ""
       },
       "rbm": [
