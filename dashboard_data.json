@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T07:11:45Z",
+  "lastUpdated": "2026-12-11T02:06:33Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
@@ -36,7 +36,7 @@
       "gap": 2636017.0,
       "crf": 544852.0,
       "appeal": null,
-      "reached": 0.07,
+      "reached": 0.56,
       "daysClient": 38,
       "daysDecision": 1,
       "daysMSNA": null,
@@ -44,13 +44,13 @@
       "daysPlanSub": 6,
       "daysPlanApproval": 14,
       "avgDisbToSig": null,
-      "avgSigToReceipt": 18.3,
+      "avgSigToReceipt": 2.5,
       "fundingSecured": 544852.0,
       "target": 277280,
-      "totalReach": 1867,
+      "totalReach": 15498,
       "totalInOpArea": null,
-      "reach6moClass": 1867,
-      "reach6moSvc": 1867,
+      "reach6moClass": 15498,
+      "reach6moSvc": 15498,
       "pct10Target6mo": null,
       "pctReachOpArea": null,
       "tenPctAffected": 277279.9,
@@ -65,7 +65,7 @@
       "dateFirstCash": null,
       "date6moMark": "Feb 27, 2027",
       "date3moMark": "Nov 27, 2026",
-      "dateLastReach": "Nov 10, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Food insecurity",
@@ -92,6 +92,11 @@
       },
       "rbm": [
         {
+          "m": "Nov 2026",
+          "i": 0,
+          "p": 7393
+        },
+        {
           "m": "Oct 2026",
           "i": 0,
           "p": 1867
@@ -100,17 +105,17 @@
       "rbo": [
         {
           "n": "",
-          "r": 0,
+          "r": 6238,
           "t": null
         },
         {
           "n": "*MISP for SRH",
-          "r": 75,
+          "r": 822,
           "t": 390
         },
         {
           "n": "*Emergency PHC",
-          "r": 1530,
+          "r": 8176,
           "t": 22100
         },
         {
@@ -132,6 +137,11 @@
         }
       ],
       "or": [
+        {
+          "o": "",
+          "q": "Planned Offering Pending Implementation",
+          "d": ""
+        },
         {
           "o": "*Emergency PHC",
           "q": "Planned Offering Pending Implementation",
@@ -178,6 +188,17 @@
         },
         {
           "partner": "",
+          "offering": "*Emergency Basic Needs and Food Security",
+          "en": "Existing",
+          "disb": null,
+          "fs": null,
+          "fd": null,
+          "agreement": null,
+          "disbToSig": "",
+          "sigToReceipt": -8
+        },
+        {
+          "partner": "",
           "offering": "Community WASH",
           "en": "Existing",
           "disb": null,
@@ -186,6 +207,28 @@
           "agreement": null,
           "disbToSig": "",
           "sigToReceipt": 84
+        },
+        {
+          "partner": "",
+          "offering": "*Emergency PHC",
+          "en": "Existing",
+          "disb": null,
+          "fs": "Oct 04, 2026",
+          "fd": null,
+          "agreement": null,
+          "disbToSig": "",
+          "sigToReceipt": -20
+        },
+        {
+          "partner": "",
+          "offering": "*Emergency PHC",
+          "en": "Existing",
+          "disb": null,
+          "fs": "Nov 01, 2026",
+          "fd": null,
+          "agreement": null,
+          "disbToSig": "",
+          "sigToReceipt": -12
         }
       ],
       "qi": []
@@ -815,7 +858,7 @@
       "gap": 850092.0,
       "crf": 500000.0,
       "appeal": 649908.0,
-      "reached": 7.03,
+      "reached": 8.48,
       "daysClient": 17,
       "daysDecision": 11,
       "daysMSNA": null,
@@ -826,12 +869,12 @@
       "avgSigToReceipt": null,
       "fundingSecured": 1149908.0,
       "target": 165294,
-      "totalReach": 172090,
+      "totalReach": 207420,
       "totalInOpArea": 2447330,
-      "reach6moClass": 172090,
-      "reach6moSvc": 172090,
+      "reach6moClass": 207420,
+      "reach6moSvc": 207420,
       "pct10Target6mo": null,
-      "pctReachOpArea": 7.03,
+      "pctReachOpArea": 8.48,
       "tenPctAffected": 244733.0,
       "pctPrep": null,
       "dateClassified": "May 15, 2026",
@@ -844,7 +887,7 @@
       "dateFirstCash": "Jun 01, 2026",
       "date6moMark": "Nov 14, 2026",
       "date3moMark": "Aug 14, 2026",
-      "dateLastReach": "Nov 12, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct Implementation",
       "type": "Food insecurity",
@@ -939,7 +982,7 @@
       "gap": 7564256.0,
       "crf": 800000.0,
       "appeal": null,
-      "reached": 7.14,
+      "reached": 6.83,
       "daysClient": 35,
       "daysDecision": 52,
       "daysMSNA": 51,
@@ -950,12 +993,12 @@
       "avgSigToReceipt": null,
       "fundingSecured": 1300000.0,
       "target": 130170,
-      "totalReach": 143639,
+      "totalReach": 129412,
       "totalInOpArea": 671023,
-      "reach6moClass": 135277,
-      "reach6moSvc": 143639,
+      "reach6moClass": 129412,
+      "reach6moSvc": 129412,
       "pct10Target6mo": null,
-      "pctReachOpArea": 20.16,
+      "pctReachOpArea": 19.29,
       "tenPctAffected": 189500.0,
       "pctPrep": null,
       "dateClassified": "Oct 27, 2025",
@@ -968,7 +1011,7 @@
       "dateFirstCash": "Mar 14, 2026",
       "date6moMark": "Apr 26, 2026",
       "date3moMark": "Jan 26, 2026",
-      "dateLastReach": "May 11, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Partner Implementation",
       "ermtDecision": "Partner Implementation",
       "type": "Food Insecurity",
@@ -1094,7 +1137,7 @@
       "gap": null,
       "crf": null,
       "appeal": null,
-      "reached": 8.65,
+      "reached": 12.44,
       "daysClient": 0,
       "daysDecision": 0,
       "daysMSNA": null,
@@ -1105,12 +1148,12 @@
       "avgSigToReceipt": null,
       "fundingSecured": null,
       "target": 30000,
-      "totalReach": 25965,
+      "totalReach": 37322,
       "totalInOpArea": 127162,
-      "reach6moClass": 25965,
-      "reach6moSvc": 25965,
+      "reach6moClass": 37322,
+      "reach6moSvc": 37322,
       "pct10Target6mo": null,
-      "pctReachOpArea": 20.42,
+      "pctReachOpArea": 29.35,
       "tenPctAffected": 30000.0,
       "pctPrep": null,
       "dateClassified": "Oct 27, 2025",
@@ -1123,7 +1166,7 @@
       "dateFirstCash": "Apr 29, 2026",
       "date6moMark": "Apr 26, 2026",
       "date3moMark": "Jan 26, 2026",
-      "dateLastReach": "May 12, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Conflict",
@@ -1269,7 +1312,7 @@
       "gap": 3795519.0,
       "crf": 812000.0,
       "appeal": null,
-      "reached": 0.08,
+      "reached": 4.4,
       "daysClient": 38,
       "daysDecision": 1,
       "daysMSNA": null,
@@ -1280,10 +1323,10 @@
       "avgSigToReceipt": null,
       "fundingSecured": 3955648.0,
       "target": 163734,
-      "totalReach": 1281,
+      "totalReach": 72006,
       "totalInOpArea": null,
-      "reach6moClass": 1281,
-      "reach6moSvc": 1281,
+      "reach6moClass": 72006,
+      "reach6moSvc": 72006,
       "pct10Target6mo": null,
       "pctReachOpArea": null,
       "tenPctAffected": 163734.0,
@@ -1298,7 +1341,7 @@
       "dateFirstCash": null,
       "date6moMark": "Feb 27, 2027",
       "date3moMark": "Nov 27, 2026",
-      "dateLastReach": "Oct 12, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Food insecurity",
@@ -1327,49 +1370,54 @@
         {
           "m": "Oct 2026",
           "i": 0,
-          "p": 38943
+          "p": 47793
+        },
+        {
+          "m": "Nov 2026",
+          "i": 0,
+          "p": 24213
         }
       ],
       "rbo": [
         {
-          "n": "Community WASH",
-          "r": 8281,
-          "t": 29530
-        },
-        {
-          "n": "*Social Work in Emergencies",
-          "r": 33,
-          "t": 2990
-        },
-        {
-          "n": "*Community Management of Acute Malnutrition (CMAM) + Infant and Young Child Feeding (IYCF)",
-          "r": 539,
-          "t": 3582
-        },
-        {
-          "n": "*Emergency Basic Needs and Food Security",
-          "r": 7892,
-          "t": 17710
-        },
-        {
-          "n": "*MISP for SRH",
-          "r": 116,
-          "t": 102
-        },
-        {
           "n": "*Emergency PHC",
-          "r": 1399,
+          "r": 16228,
           "t": 46870
         },
         {
           "n": "*Focused MHPSS Interventions",
-          "r": 2008,
+          "r": 5652,
           "t": 4260
         },
         {
+          "n": "Community WASH",
+          "r": 9681,
+          "t": 29530
+        },
+        {
           "n": "Community Risk Mitigation and Access",
-          "r": 18675,
+          "r": 37418,
           "t": 58860
+        },
+        {
+          "n": "*Social Work in Emergencies",
+          "r": 94,
+          "t": 2990
+        },
+        {
+          "n": "*Community Management of Acute Malnutrition (CMAM) + Infant and Young Child Feeding (IYCF)",
+          "r": 1594,
+          "t": 3582
+        },
+        {
+          "n": "*Emergency Basic Needs and Food Security",
+          "r": 1127,
+          "t": 2530
+        },
+        {
+          "n": "*MISP for SRH",
+          "r": 212,
+          "t": 102
         }
       ],
       "fs": [
@@ -1761,7 +1809,7 @@
       "gap": -1466579.0,
       "crf": 700000.0,
       "appeal": 1868800.0,
-      "reached": 10.46,
+      "reached": 10.65,
       "daysClient": 32,
       "daysDecision": 4,
       "daysMSNA": null,
@@ -1772,10 +1820,10 @@
       "avgSigToReceipt": null,
       "fundingSecured": 2818708.0,
       "target": 63294,
-      "totalReach": 67792,
+      "totalReach": 69008,
       "totalInOpArea": null,
-      "reach6moClass": 67792,
-      "reach6moSvc": 67792,
+      "reach6moClass": 69008,
+      "reach6moSvc": 69008,
       "pct10Target6mo": null,
       "pctReachOpArea": null,
       "tenPctAffected": 64800.200000000004,
@@ -1790,7 +1838,7 @@
       "dateFirstCash": "Jul 14, 2026",
       "date6moMark": "Dec 11, 2026",
       "date3moMark": "Sep 11, 2026",
-      "dateLastReach": "Nov 17, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct Implementation",
       "ermtDecision": "Direct Implementation",
       "type": "Food insecurity",
@@ -1928,7 +1976,7 @@
       "gap": 5813992.0,
       "crf": 1000000.0,
       "appeal": null,
-      "reached": 2.32,
+      "reached": 3.94,
       "daysClient": 1,
       "daysDecision": 4,
       "daysMSNA": null,
@@ -1939,10 +1987,10 @@
       "avgSigToReceipt": null,
       "fundingSecured": 4186008.0,
       "target": 128935,
-      "totalReach": 30159,
+      "totalReach": 51261,
       "totalInOpArea": null,
-      "reach6moClass": 30159,
-      "reach6moSvc": 30159,
+      "reach6moClass": 51261,
+      "reach6moSvc": 51261,
       "pct10Target6mo": null,
       "pctReachOpArea": null,
       "tenPctAffected": 130000.0,
@@ -1957,7 +2005,7 @@
       "dateFirstCash": null,
       "date6moMark": "Dec 28, 2026",
       "date3moMark": "Sep 28, 2026",
-      "dateLastReach": "Nov 17, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Natural",
@@ -1986,7 +2034,7 @@
         {
           "m": "Aug 2026",
           "i": 0,
-          "p": 1993
+          "p": 2055
         },
         {
           "m": "Jul 2026",
@@ -1994,31 +2042,41 @@
           "p": 1080
         },
         {
+          "m": "Dec 2026",
+          "i": 0,
+          "p": 1659
+        },
+        {
           "m": "Oct 2026",
           "i": 0,
-          "p": 13115
+          "p": 15751
         },
         {
           "m": "Sep 2026",
           "i": 0,
-          "p": 10288
+          "p": 10520
         },
         {
           "m": "Nov 2026",
           "i": 0,
-          "p": 3683
+          "p": 20196
         }
       ],
       "rbo": [
         {
           "n": "*Focused MHPSS Interventions",
-          "r": 2211,
+          "r": 3155,
           "t": 7862
         },
         {
           "n": "Responsive Information Services",
-          "r": 8690,
+          "r": 13698,
           "t": 36080
+        },
+        {
+          "n": "*Social Work in Emergencies",
+          "r": 2649,
+          "t": 6193
         },
         {
           "n": "Community WASH",
@@ -2026,13 +2084,8 @@
           "t": 53290
         },
         {
-          "n": "*Social Work in Emergencies",
-          "r": 1781,
-          "t": 6193
-        },
-        {
           "n": "*Emergency PHC",
-          "r": 10422,
+          "r": 24704,
           "t": 81605
         }
       ],
@@ -2403,7 +2456,7 @@
       "dateFirstCash": "Dec 24, 2025",
       "date6moMark": "May 10, 2026",
       "date3moMark": "Feb 10, 2026",
-      "dateLastReach": "Sep 29, 2026",
+      "dateLastReach": "Dec 10, 2026",
       "decision": "Direct and Partner Implementation",
       "ermtDecision": "Direct and Partner Implementation",
       "type": "Food insecurity",
