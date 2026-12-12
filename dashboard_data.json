@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T18:46:58Z",
+  "lastUpdated": "2026-12-12T10:48:05Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
@@ -506,25 +506,25 @@
       "pd": [],
       "qi": [
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs at endline-June-2026",
+          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-June-2026",
           "v": 83,
           "t": "",
           "d": "Jun 30, 2026"
         },
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs at endline-May-2026",
+          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-May-2026",
           "v": 79,
           "t": 50,
           "d": "May 31, 2026"
         },
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs at endline-August-2026",
+          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-August-2026",
           "v": 62,
           "t": "",
           "d": "Aug 31, 2026"
         },
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs at endline-July-2026",
+          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-July-2026",
           "v": 82,
           "t": "",
           "d": "Jul 31, 2026"
@@ -1924,37 +1924,37 @@
       "pd": [],
       "qi": [
         {
-          "o": "NG525-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS)\"-July-2026",
+          "o": "NG525-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS) [FCS>35 or FCS>42 ...see FCS guidance note for threshold values]\"-July-2026",
           "v": 21,
           "t": 70,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "NG525-\"% of surveyed beneficiary households with  \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores\"-August-2026",
+          "o": "NG525-\"% of surveyed beneficiary households with \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores [rCSI<11]\"-August-2026",
           "v": 80,
           "t": "",
           "d": "Aug 31, 2026"
         },
         {
-          "o": "NG525-% of beneficiary households that report they were able to Meet their Basic Needs at endline-September-2026",
+          "o": "NG525-% of beneficiary households that report they were able to Meet their Basic Needs-September-2026",
           "v": 87,
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "NG525-% of beneficiary households that report they were able to Meet their Basic Needs at endline-July-2026",
+          "o": "NG525-% of beneficiary households that report they were able to Meet their Basic Needs-July-2026",
           "v": 15,
           "t": 65,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "NG525-\"% of surveyed beneficiary households with  \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores\"-July-2026",
+          "o": "NG525-\"% of surveyed beneficiary households with \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores [rCSI<11]\"-July-2026",
           "v": 0.4,
           "t": 70,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "NG525-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS)\"-September-2026",
+          "o": "NG525-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS) [FCS>35 or FCS>42 ...see FCS guidance note for threshold values]\"-September-2026",
           "v": 97,
           "t": "",
           "d": "Sep 30, 2026"
