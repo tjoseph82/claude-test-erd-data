@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T09:12:53Z",
+  "lastUpdated": "2026-12-15T09:00:55Z",
   "fiscalYear": 2026,
   "averages": {
     "decision": 13,
@@ -506,25 +506,25 @@
       "pd": [],
       "qi": [
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-June-2026",
+          "o": "LB504-Emergency Basic Needs and Food Security-% of beneficiary households that report they were able to Meet their Basic Needs-June-2026",
           "v": 83,
           "t": "",
           "d": "Jun 30, 2026"
         },
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-May-2026",
+          "o": "LB504-Emergency Basic Needs and Food Security-% of beneficiary households that report they were able to Meet their Basic Needs-May-2026",
           "v": 79,
           "t": 50,
           "d": "May 31, 2026"
         },
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-August-2026",
+          "o": "LB504-Emergency Basic Needs and Food Security-% of beneficiary households that report they were able to Meet their Basic Needs-August-2026",
           "v": 62,
           "t": "",
           "d": "Aug 31, 2026"
         },
         {
-          "o": "LB504-% of beneficiary households that report they were able to Meet their Basic Needs-July-2026",
+          "o": "LB504-Emergency Basic Needs and Food Security-% of beneficiary households that report they were able to Meet their Basic Needs-July-2026",
           "v": 82,
           "t": "",
           "d": "Jul 31, 2026"
@@ -770,73 +770,73 @@
       "pd": [],
       "qi": [
         {
-          "o": "CD517-% of training participants in IPC training scoring 80% or higher on post-training assessment-August-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of training participants in IPC training scoring 80% or higher on post-training assessment-August-2026",
           "v": 77,
           "t": 70,
           "d": "Aug 31, 2026"
         },
         {
-          "o": "CD517-% of health facilities scoring 80% or above across ALL indicators using the standard IPC checklist-September-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of health facilities scoring 80% or above across ALL indicators using the standard IPC checklist-September-2026",
           "v": 20,
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "CD517- % of clients receiving focused MHPSS services whose score on a basic MHPSS assessment improves-July-2026",
+          "o": "CD517-Focused MHPSS Interventions- % of clients receiving focused MHPSS services whose score on a basic MHPSS assessment improves-July-2026",
           "v": 40.4,
           "t": 80,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "CD517-% of suspected cases for (outbreak disease) reported to the surveillance system within 24 hours of detection-July-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of suspected cases for (outbreak disease) reported to the surveillance system within 24 hours of detection-July-2026",
           "v": 100,
           "t": 90,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "CD517-% of participants trained who improved their knowledge of protection and wellbeing topics-July-2026",
+          "o": "CD517-Community Risk Mitigation and Access-% of participants trained who improved their knowledge of protection and wellbeing topics-July-2026",
           "v": 37,
           "t": 80,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "CD517-% of community members surveyed through RCCE channels who correctly recall atleast one key outbreak prevention message-September-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of community members surveyed through RCCE channels who correctly recall atleast one key outbreak prevention message-September-2026",
           "v": 83,
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "CD517-% of community members surveyed through RCCE channels who correctly recall atleast one key outbreak prevention message-July-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of community members surveyed through RCCE channels who correctly recall atleast one key outbreak prevention message-July-2026",
           "v": 64.2,
           "t": 80,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "CD517-% of training participants in IPC training scoring 80% or higher on post-training assessment-September-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of training participants in IPC training scoring 80% or higher on post-training assessment-September-2026",
           "v": "",
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "CD517-% of suspected cases for (outbreak disease) reported to the surveillance system within 24 hours of detection-September-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of suspected cases for (outbreak disease) reported to the surveillance system within 24 hours of detection-September-2026",
           "v": 100,
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "CD517-% of health facilities scoring 80% or above across ALL indicators using the standard IPC checklist-June-2026",
+          "o": "CD517-Outbreak Prevention and Response-% of health facilities scoring 80% or above across ALL indicators using the standard IPC checklist-June-2026",
           "v": 0,
           "t": 80,
           "d": "Jun 30, 2026"
         },
         {
-          "o": "CD517- % of clients receiving focused MHPSS services whose score on a basic MHPSS assessment improves-September-2026",
+          "o": "CD517-Focused MHPSS Interventions- % of clients receiving focused MHPSS services whose score on a basic MHPSS assessment improves-September-2026",
           "v": "",
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "CD517-% of participants trained who improved their knowledge of protection and wellbeing topics-September-2026",
+          "o": "CD517-Community Risk Mitigation and Access-% of participants trained who improved their knowledge of protection and wellbeing topics-September-2026",
           "v": 81,
           "t": "",
           "d": "Sep 30, 2026"
@@ -1924,37 +1924,49 @@
       "pd": [],
       "qi": [
         {
-          "o": "NG525-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS) [FCS>35 or FCS>42 ...see FCS guidance note for threshold values]\"-July-2026",
+          "o": "NG525-Emergency Basic Needs and Food Security-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS) [FCS>35 or FCS>42 ...see FCS guidance note for threshold values]\"-July-2026",
           "v": 21,
           "t": 70,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "NG525-\"% of surveyed beneficiary households with \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores [rCSI<11]\"-August-2026",
+          "o": "NG525-Emergency Basic Needs and Food Security-\"% of surveyed beneficiary households with \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores [rCSI<11]\"-August-2026",
           "v": 80,
           "t": "",
           "d": "Aug 31, 2026"
         },
         {
-          "o": "NG525-% of beneficiary households that report they were able to Meet their Basic Needs-September-2026",
+          "o": "NG525-Emergency Basic Needs and Food Security-CROPS and PCCs (standard operating procedures) contextualized and approved for the response context",
+          "v": "",
+          "t": "",
+          "d": null
+        },
+        {
+          "o": "NG525-Emergency Basic Needs and Food Security- % of cash distribution activities/projects that score at least 80% using the Emergency Cash Minimum Standard checklist by month 6.",
+          "v": "",
+          "t": "",
+          "d": null
+        },
+        {
+          "o": "NG525-Emergency Basic Needs and Food Security-% of beneficiary households that report they were able to Meet their Basic Needs-September-2026",
           "v": 87,
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "NG525-% of beneficiary households that report they were able to Meet their Basic Needs-July-2026",
+          "o": "NG525-Emergency Basic Needs and Food Security-% of beneficiary households that report they were able to Meet their Basic Needs-July-2026",
           "v": 15,
           "t": 65,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "NG525-\"% of surveyed beneficiary households with \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores [rCSI<11]\"-July-2026",
+          "o": "NG525-Emergency Basic Needs and Food Security-\"% of surveyed beneficiary households with \"\"Food Secure\"\" Reduced Coping Strategies Index (rCSI) scores [rCSI<11]\"-July-2026",
           "v": 0.4,
           "t": 70,
           "d": "Jul 31, 2026"
         },
         {
-          "o": "NG525-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS) [FCS>35 or FCS>42 ...see FCS guidance note for threshold values]\"-September-2026",
+          "o": "NG525-Emergency Basic Needs and Food Security-\"% of surveyed beneficiary households with \"\"acceptable\"\" Food Consumption scores (FCS) [FCS>35 or FCS>42 ...see FCS guidance note for threshold values]\"-September-2026",
           "v": 97,
           "t": "",
           "d": "Sep 30, 2026"
@@ -2111,13 +2123,13 @@
       "pd": [],
       "qi": [
         {
-          "o": "VE526-% of participants trained who improved their knowledge of protection and wellbeing topics-September-2026",
+          "o": "VE526-Community Risk Mitigation and Access-% of participants trained who improved their knowledge of protection and wellbeing topics-September-2026",
           "v": "",
           "t": "",
           "d": "Sep 30, 2026"
         },
         {
-          "o": "VE526- # of clients treated for sexually transmitted infections (STIs)-September-2026",
+          "o": "VE526-MISP for SRH- # of clients treated for sexually transmitted infections (STIs)-September-2026",
           "v": "",
           "t": "",
           "d": "Sep 30, 2026"
